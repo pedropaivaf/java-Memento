@@ -12,14 +12,6 @@ Um pedido passa por estados: Pendente → Confirmado → EmEntrega → Entregue.
 
 Os estados (`PedidoEstado`) são Singletons implementados como interface com cinco classes concretas.
 
-## Como rodar
-
-```bash
-cd java-Memento
-mvn test
-```
-
-7 testes passando.
 
 ## Diagrama de classes
 
